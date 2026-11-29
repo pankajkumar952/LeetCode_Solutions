@@ -1,4 +1,3 @@
-
 class Solution {
     int[] parent;
     int[] rank;
