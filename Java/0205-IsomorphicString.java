@@ -1,4 +1,3 @@
-
 class Solution {
     public boolean isIsomorphic(String s, String t) {
         int[] mapST = new int[256];
