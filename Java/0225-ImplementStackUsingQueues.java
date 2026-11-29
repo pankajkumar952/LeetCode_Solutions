@@ -6,7 +6,6 @@ class MyStack {
 
     public MyStack() {
     }
-
     public void push(int x) {
         q2.offer(x);
 
