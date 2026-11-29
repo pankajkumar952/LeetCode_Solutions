@@ -17,7 +17,6 @@ class MyStack {
         q1 = q2;
         q2 = temp;
     }
-
     public int pop() {
         return q1.poll();
     }
