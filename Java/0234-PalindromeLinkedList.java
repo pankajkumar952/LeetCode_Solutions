@@ -3,7 +3,6 @@ class Solution {
         if (head == null || head.next == null) {
             return true;
         }
-
         ListNode slow = head;
         ListNode fast = head;
 
