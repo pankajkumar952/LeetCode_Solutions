@@ -1,6 +1,4 @@
-
 import java.util.Stack;
-
 class MyQueue {
     Stack<Integer> input;
     Stack<Integer> output;
