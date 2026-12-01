@@ -1,4 +1,3 @@
-
 class Solution {
     public String baseNeg2(int n) {
         if (n == 0) {
