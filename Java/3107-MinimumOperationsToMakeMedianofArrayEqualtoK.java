@@ -1,6 +1,4 @@
-
 import java.util.Arrays;
-
 class Solution {
     public long minOperationsToMakeMedianK(int[] nums, int k) {
         Arrays.sort(nums);
