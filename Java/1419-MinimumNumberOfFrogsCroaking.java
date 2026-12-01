@@ -1,4 +1,3 @@
-
 class Solution {
     public int minNumberOfFrogs(String croakOfFrogs) {
         int[] count = new int[5];
