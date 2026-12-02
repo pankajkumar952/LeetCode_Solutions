@@ -9,7 +9,6 @@ class Solution {
                 n /= factor;
             }
         }
-
         return n == 1;
     }
 }
