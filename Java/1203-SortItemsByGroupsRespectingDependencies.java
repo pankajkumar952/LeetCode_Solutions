@@ -1,6 +1,4 @@
-
 import java.util.*;
-
 class Solution {
     public int[] sortItems(int n, int m, int[] group, List<List<Integer>> beforeItems) {
         for (int i = 0; i < n; i++) {
