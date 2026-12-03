@@ -2,7 +2,6 @@ class Solution {
     public int[] resultsArray(int[] nums, int k) {
         int n = nums.length;
         int[] ans = new int[n - k + 1];
-
         int count = 1;
 
         for (int i = 1; i < n; i++) {
