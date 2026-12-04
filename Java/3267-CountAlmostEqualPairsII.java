@@ -1,3 +1,4 @@
+
 import java.util.*;
 
 class Solution {
@@ -6,12 +7,14 @@ class Solution {
         int ans = 0;
 
         for (int num : nums) {
-            Set<Integer> possible = new HashSet<>();
-            char[] arr = String.valueOf(num).toCharArray();
+            String s = String.format("%07d", num);
+            Set<Integer> seen = new HashSet<>();
 
-            generate(arr, 0, possible);
+            char[] arr = s.toCharArray();
 
-            for (int val : possible) {
+            generate(arr, 0, seen);
+
+            for (int val : seen) {
                 ans += freq.getOrDefault(val, 0);
             }
 
@@ -21,20 +24,20 @@ class Solution {
         return ans;
     }
 
-    private void generate(char[] arr, int count, Set<Integer> set) {
-        set.add(Integer.parseInt(new String(arr)));
+    private void generate(char[] arr, int swaps, Set<Integer> seen) {
+        seen.add(Integer.parseInt(new String(arr)));
 
-        if (count == 2) {
+        if (swaps == 2) {
             return;
         }
 
-        for (int i = 0; i < arr.length; i++) {
-            for (int j = i + 1; j < arr.length; j++) {
+        for (int i = 0; i < 7; i++) {
+            for (int j = i + 1; j < 7; j++) {
                 char temp = arr[i];
                 arr[i] = arr[j];
                 arr[j] = temp;
 
-                generate(arr, count + 1, set);
+                generate(arr, swaps + 1, seen);
 
                 temp = arr[i];
                 arr[i] = arr[j];
