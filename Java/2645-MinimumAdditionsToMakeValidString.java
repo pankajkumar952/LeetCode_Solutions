@@ -1,16 +1,13 @@
 class Solution {
-    public int add minimum(String word) {
-        int count = 0;
-        int prev = 'c';
+    public int addMinimum(String word) {
+        int groups = 1;
 
-        for (char ch : word.toCharArray()) {
-            if (ch <= prev) {
-                count += 3;
+        for (int i = 1; i < word.length(); i++) {
+            if (word.charAt(i) <= word.charAt(i - 1)) {
+                groups++;
             }
-            count += ch == 'a' ? 0 : ch == 'b' ? 1 : 2;
-            prev = ch;
         }
 
-        return count - word.length();
+        return groups * 3 - word.length();
     }
 }
