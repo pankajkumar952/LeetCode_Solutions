@@ -1,6 +1,4 @@
-
 import java.util.*;
-
 class Solution {
     public int countPairs(int[] nums) {
         Map<Integer, Integer> freq = new HashMap<>();
