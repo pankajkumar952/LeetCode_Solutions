@@ -7,9 +7,9 @@ class Solution {
 
         for (int num : nums) {
             Set<Integer> possible = new HashSet<>();
-            char[] digits = String.valueOf(num).toCharArray();
+            char[] arr = String.valueOf(num).toCharArray();
 
-            generate(digits, 0, possible);
+            generate(arr, 0, possible);
 
             for (int val : possible) {
                 ans += freq.getOrDefault(val, 0);
@@ -21,27 +21,25 @@ class Solution {
         return ans;
     }
 
-    private void generate(char[] digits, int swaps, Set<Integer> set) {
-        set.add(Integer.parseInt(new String(digits)));
+    private void generate(char[] arr, int count, Set<Integer> set) {
+        set.add(Integer.parseInt(new String(arr)));
 
-        if (swaps == 2) {
+        if (count == 2) {
             return;
         }
 
-        for (int i = 0; i < digits.length; i++) {
-            for (int j = i + 1; j < digits.length; j++) {
-                swap(digits, i, j);
+        for (int i = 0; i < arr.length; i++) {
+            for (int j = i + 1; j < arr.length; j++) {
+                char temp = arr[i];
+                arr[i] = arr[j];
+                arr[j] = temp;
 
-                generate(digits, swaps + 1, set);
+                generate(arr, count + 1, set);
 
-                swap(digits, i, j);
+                temp = arr[i];
+                arr[i] = arr[j];
+                arr[j] = temp;
             }
         }
-    }
-
-    private void swap(char[] arr, int i, int j) {
-        char temp = arr[i];
-        arr[i] = arr[j];
-        arr[j] = temp;
     }
 }
