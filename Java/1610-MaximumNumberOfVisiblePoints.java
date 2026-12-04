@@ -1,5 +1,4 @@
 import java.util.*;
-
 class Solution {
     public int visiblePoints(List<List<Integer>> points, int angle, List<Integer> location) {
         List<Double> angles = new ArrayList<>();
