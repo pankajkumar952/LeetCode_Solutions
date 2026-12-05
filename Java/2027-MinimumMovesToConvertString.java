@@ -1,4 +1,3 @@
-
 class Solution {
     public int minimumMoves(String s) {
         int count = 0;
