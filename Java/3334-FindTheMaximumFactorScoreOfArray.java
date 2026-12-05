@@ -1,4 +1,3 @@
-
 class Solution {
     public long maxScore(int[] nums) {
         int n = nums.length;
