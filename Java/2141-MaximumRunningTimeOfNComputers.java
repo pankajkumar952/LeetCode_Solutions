@@ -1,7 +1,6 @@
 class Solution {
     public long maxRunTime(int n, int[] batteries) {
         long total = 0;
-
         for (int battery : batteries) {
             total += battery;
         }
