@@ -1,6 +1,4 @@
-
 import java.util.*;
-
 class Solution {
     public int findMinDifference(List<String> timePoints) {
         List<Integer> minutes = new ArrayList<>();
