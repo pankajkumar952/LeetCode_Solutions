@@ -1,5 +1,3 @@
-
-
 class Solution {
     public int minimumOperationsToWriteY(int[][] grid) {
         int n = grid.length;
