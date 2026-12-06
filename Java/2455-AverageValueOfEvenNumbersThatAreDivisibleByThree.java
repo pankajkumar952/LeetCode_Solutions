@@ -1,4 +1,3 @@
-
 class Solution {
     public int averageValue(int[] nums) {
         int sum = 0;
