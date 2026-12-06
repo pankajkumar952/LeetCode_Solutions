@@ -1,6 +1,4 @@
-
 import java.util.*;
-
 class Solution {
     public int[][] validArrangement(int[][] pairs) {
         Map<Integer, Stack<Integer>> graph = new HashMap<>();
