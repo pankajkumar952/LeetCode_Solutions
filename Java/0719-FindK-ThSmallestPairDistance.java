@@ -1,6 +1,4 @@
-
 import java.util.Arrays;
-
 class Solution {
     public int smallestDistancePair(int[] nums, int k) {
         Arrays.sort(nums);
