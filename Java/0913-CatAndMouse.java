@@ -1,4 +1,3 @@
-
 class Solution {
     public int catMouseGame(int[][] graph) {
         int n = graph.length;
