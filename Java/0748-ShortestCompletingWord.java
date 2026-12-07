@@ -1,4 +1,3 @@
-
 class Solution {
     public String shortestCompletingWord(String licensePlate, String[] words) {
         int[] required = new int[26];
