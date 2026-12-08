@@ -1,4 +1,3 @@
-
 class Solution {
     public int minDays(int n) {
         int[] dp = new int[n + 1];
