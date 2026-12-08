@@ -1,88 +1,57 @@
-4085. Find Root of a Colored Tree
-Medium
-premium lock icon
-Companies
-Hint
-You are given an undirected tree of n nodes labeled from 0 to n - 1, represented by a 2D integer array edges of length n - 1, where edges[i] = [ui, vi] indicates that there is an undirected edge between nodes ui and vi.
 
-You are also given a string colors of length n, where colors[i] is one of 'R', 'B', or 'W', and denotes the color of node i.
+import java.util.*;
 
-A node chosen as root must satisfy both of the following conditions once the tree is oriented away from it:
+class Solution {
+    public int findRoot(int[][] edges, String colors) {
+        int n = colors.length();
 
-Binary-tree property: Every node has at most two children.
-Layered color pattern: All nodes at the same depth have the same color. Starting at depth 0, these colors follow one of the three repeating sequences:
-R → B → W → R → B → W → ...
-B → W → R → B → W → R → ...
-W → R → B → W → R → B → ...
-Return the index of any root that satisfies both conditions, or -1 if no such root exists.
+        List<Integer>[] graph = new ArrayList[n];
 
-A tree is a connected undirected graph with no cycles.
+        for (int i = 0; i < n; i++) {
+            graph[i] = new ArrayList<>();
+        }
 
-The depth of a node is the number of edges on the path from the root to that node. The root has depth 0. A child of a node is an adjacent node whose depth is one greater.
+        for (int[] edge : edges) {
+            int u = edge[0];
+            int v = edge[1];
 
-The degree of a node is the number of edges incident to it.
+            graph[u].add(v);
+            graph[v].add(u);
+        }
 
- 
+        int[] indegree = new int[n];
 
-Example 1:
+        for (int u = 0; u < n; u++) {
+            for (int v : graph[u]) {
+                if (nextColor(colors.charAt(u)) == colors.charAt(v)) {
+                    indegree[v]++;
+                } else if (nextColor(colors.charAt(v)) != colors.charAt(u)) {
+                    return -1;
+                }
+            }
+        }
 
-Input: edges = [[3,1],[3,2],[1,4],[2,0]], colors = "BRRWB"
+        int root = -1;
 
-Output: 3
+        for (int i = 0; i < n; i++) {
+            if (indegree[i] == 0) {
+                if (root != -1) {
+                    return -1;
+                }
+                root = i;
+            }
 
-Explanation:
+            if (indegree[i] > 1) {
+                return -1;
+            }
+        }
 
+        return root;
+    }
 
-
-Rooting at node 3 gives each node at most two children and every edge advances to the next color in the cycle (W → R → B), so return 3.
-
-Example 2:
-
-Input: edges = [[0,1],[1,2],[2,3]], colors = "RBRB"
-
-Output: -1
-
-Explanation:
-
-
-
-No root satisfies the required color step on every edge, so return -1.
-
- 
-
-Constraints:
-
-2 <= n <= 105
-edges.length == n - 1
-edges[i] = [ui, vi]
-0 <= ui, vi < n
-colors.length == n
-colors[i] is one of 'R', 'B', 'W'.
-The input graph is a tree and every node has degree at most three.
- 
-
-Seen this question in a real interview before?
-1/6
-Yes
-No
-Accepted
-11,676/26.9K
-Acceptance Rate
-43.4%
-Topics
-icon
-Companies
-Hint 1
-Hint 2
-Hint 3
-Hint 4
-Hint 5
-Hint 6
-Discussion (41)
-
-
-Choose a type
-
-
-
-Copyright © 2026 LeetCode. All rights reserved.
+    private char nextColor(char c) {
+        if (c == 'R') return 'B';
+        if (c == 'B') return 'W';
+        return 'R';
+    }
+}
