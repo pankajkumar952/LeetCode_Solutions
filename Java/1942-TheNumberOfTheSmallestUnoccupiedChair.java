@@ -1,6 +1,4 @@
-
 import java.util.*;
-
 class Solution {
     public int smallestChair(int[][] times, int targetFriend) {
         int n = times.length;
