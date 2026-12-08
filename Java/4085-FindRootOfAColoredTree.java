@@ -1,6 +1,4 @@
-
 import java.util.*;
-
 class Solution {
     public int findColoredRoot(int[][] edges, String colors) {
         int n = colors.length();
