@@ -2,7 +2,7 @@
 import java.util.*;
 
 class Solution {
-    public int findRoot(int[][] edges, String colors) {
+    public int findColoredRoot(int[][] edges, String colors) {
         int n = colors.length();
 
         List<Integer>[] graph = new ArrayList[n];
