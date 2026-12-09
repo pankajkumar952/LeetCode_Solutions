@@ -1,5 +1,3 @@
-
-
 class Solution {
     boolean[][] graph = new boolean[128][128];
 
