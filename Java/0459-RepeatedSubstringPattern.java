@@ -1,5 +1,3 @@
-
-
 class Solution {
     public boolean repeatedSubstringPattern(String s) {
         String doubled = s + s;
