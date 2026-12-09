@@ -1,40 +1,21 @@
 class Solution {
-    boolean[][] graph = new boolean[128][128];
-
     public boolean matchReplacement(String s, String sub, char[][] mappings) {
+        boolean[][] canMap = new boolean[128][128];
+        for (int c = 0; c < 128; ++c) {
+            canMap[c][c] = true;
+        }
         for (char[] m : mappings) {
-            graph[m[0]][m[1]] = true;
+            canMap[m[0]][m[1]] = true;
         }
 
-        for (int i = 0; i <= s.length() - sub.length(); i++) {
-            boolean match = true;
-
-            for (int j = 0; j < sub.length(); j++) {
-                if (!canMatch(sub.charAt(j), s.charAt(i + j), new boolean[128])) {
-                    match = false;
-                    break;
-                }
+        int n = s.length(), m = sub.length();
+        for (int i = 0; i <= n - m; ++i) {
+            int j = 0;
+            while (j < m && canMap[sub.charAt(j)][s.charAt(i + j)]) {
+                ++j;
             }
-
-            if (match) return true;
+            if (j == m) return true;
         }
-
-        return false;
-    }
-
-    private boolean canMatch(char from, char to, boolean[] visited) {
-        if (from == to) return true;
-
-        if (visited[from]) return false;
-
-        visited[from] = true;
-
-        for (int i = 0; i < 128; i++) {
-            if (graph[from][i] && canMatch((char) i, to, visited)) {
-                return true;
-            }
-        }
-
         return false;
     }
 }
