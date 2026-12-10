@@ -1,4 +1,3 @@
-
 class Solution {
     public int countGoodSubstrings(String s) {
         int count = 0;
