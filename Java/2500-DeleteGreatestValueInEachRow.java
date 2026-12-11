@@ -1,6 +1,4 @@
-
 import java.util.*;
-
 class Solution {
     public int deleteGreatestValue(int[][] grid) {
         int m = grid.length;
