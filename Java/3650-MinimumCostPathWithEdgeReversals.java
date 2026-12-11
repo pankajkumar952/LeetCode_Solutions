@@ -1,6 +1,4 @@
-
 import java.util.*;
-
 class Solution {
     public int minCost(int n, int[][] edges) {
         List<int[]>[] graph = new ArrayList[n];
