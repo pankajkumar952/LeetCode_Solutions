@@ -1,5 +1,6 @@
+
 class Solution {
-    public boolean isSubsequence(String s, String t) {
+    public boolean canMakeSubsequence(String s, String t) {
         int i = 0, j = 0;
         boolean replaced = false;
 
