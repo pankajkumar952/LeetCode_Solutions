@@ -1,4 +1,3 @@
-
 class Solution {
     public int diagonalPrime(int[][] nums) {
         int n = nums.length;
