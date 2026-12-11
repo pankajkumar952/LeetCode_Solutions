@@ -1,4 +1,3 @@
-
 class Solution {
     public int maxAscendingSum(int[] nums) {
         int sum = nums[0];
