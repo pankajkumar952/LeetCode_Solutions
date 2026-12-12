@@ -1,6 +1,4 @@
-
 import java.util.*;
-
 class Solution {
     public int[] answerQueries(int[] nums, int[] queries) {
         Arrays.sort(nums);
