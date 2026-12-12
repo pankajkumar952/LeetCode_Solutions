@@ -1,6 +1,4 @@
-
 import java.util.*;
-
 class Solution {
     public int findLHS(int[] nums) {
         HashMap<Integer, Integer> map = new HashMap<>();
