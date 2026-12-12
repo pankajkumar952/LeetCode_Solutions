@@ -1,19 +1,34 @@
 
-import java.util.*;
-
 class Solution {
     public long maxProduct(int[] nums) {
-        Arrays.sort(nums);
+        long max1 = Long.MIN_VALUE;
+        long max2 = Long.MIN_VALUE;
+        long min1 = Long.MAX_VALUE;
+        long min2 = Long.MAX_VALUE;
 
-        int n = nums.length;
+        for (int num : nums) {
+            if (num > max1) {
+                max2 = max1;
+                max1 = num;
+            } else if (num > max2) {
+                max2 = num;
+            }
 
-        long max = Long.MIN_VALUE;
+            if (num < min1) {
+                min2 = min1;
+                min1 = num;
+            } else if (num < min2) {
+                min2 = num;
+            }
+        }
 
-        max = Math.max(max, 105L * nums[n - 1] * nums[n - 2]);
-        max = Math.max(max, -105L * nums[0] * nums[1]);
-        max = Math.max(max, 105L * nums[0] * nums[n - 1]);
-        max = Math.max(max, -105L * nums[0] * nums[n - 1]);
+        long k = 100000;
 
-        return max;
+        long ans = Math.max(k * max1 * max2, k * min1 * min2);
+
+        ans = Math.max(ans, -k * max1 * min1);
+        ans = Math.max(ans, -k * max2 * min2);
+
+        return ans;
     }
 }
