@@ -1,4 +1,3 @@
-
 class Solution {
     public long maxProduct(int[] nums) {
         long max1 = Long.MIN_VALUE;
