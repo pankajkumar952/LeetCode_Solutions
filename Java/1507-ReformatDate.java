@@ -1,5 +1,3 @@
-
-
 class Solution {
     public String reformatDate(String date) {
         String[] parts = date.split(" ");
