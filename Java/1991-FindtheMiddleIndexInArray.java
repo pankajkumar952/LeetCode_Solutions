@@ -1,5 +1,3 @@
-
-
 class Solution {
     public int findMiddleIndex(int[] nums) {
         int total = 0;
