@@ -1,5 +1,3 @@
-
-
 class Solution {
     public int countPyramids(int[][] grid) {
         int m = grid.length;
