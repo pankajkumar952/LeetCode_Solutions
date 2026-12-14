@@ -1,5 +1,6 @@
+
 class Solution {
-    public int countPrefix(String s) {
+    public int countValidPrefixes(String s) {
         int zero = 0;
         int one = 0;
         int ans = 0;
