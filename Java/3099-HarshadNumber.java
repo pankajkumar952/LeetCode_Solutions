@@ -1,4 +1,3 @@
-
 class Solution {
     public int sumOfTheDigitsOfHarshadNumber(int x) {
         int sum = 0;
