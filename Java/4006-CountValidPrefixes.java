@@ -1,4 +1,3 @@
-
 class Solution {
     public int countValidPrefixes(String s) {
         int zero = 0;
