@@ -1,5 +1,3 @@
-
-
 class Solution {
     public int[][] findFarmland(int[][] land) {
         int m = land.length;
