@@ -1,5 +1,3 @@
-
-
 class Solution {
     public int distributeCandies(int n, int limit) {
         int count = 0;
