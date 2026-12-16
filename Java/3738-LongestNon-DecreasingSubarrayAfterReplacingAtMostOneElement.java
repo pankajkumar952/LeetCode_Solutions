@@ -1,5 +1,3 @@
-
-
 class Solution {
     public int longestSubarray(int[] nums) {
         int n = nums.length;
