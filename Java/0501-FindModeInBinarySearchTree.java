@@ -1,5 +1,3 @@
-
-
 class Solution {
     List<Integer> result = new ArrayList<>();
     int prev = 0;
