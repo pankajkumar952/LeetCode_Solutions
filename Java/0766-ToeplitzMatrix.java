@@ -1,5 +1,3 @@
-
-
 class Solution {
     public boolean isToeplitzMatrix(int[][] matrix) {
         int m = matrix.length;
