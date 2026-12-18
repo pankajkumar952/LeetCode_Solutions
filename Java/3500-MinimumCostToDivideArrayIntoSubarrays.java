@@ -1,5 +1,3 @@
-
-
 class Solution {
     public long minimumCost(int[] nums, int[] cost, long k) {
         int n = nums.length;
