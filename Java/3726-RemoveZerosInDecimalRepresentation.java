@@ -1,5 +1,3 @@
-
-
 class Solution {
     public long removeZeros(long n) {
         long result = 0;
