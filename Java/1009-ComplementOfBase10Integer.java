@@ -1,5 +1,3 @@
-
-
 class Solution {
     public int bitwiseComplement(int n) {
         if (n == 0) {
