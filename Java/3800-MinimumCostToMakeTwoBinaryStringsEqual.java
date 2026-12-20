@@ -1,28 +1,27 @@
 class Solution {
     public long minimumCost(String s, String t, int flipCost, int swapCost, int crossCost) {
-        int n = s.length();
-        long mismatch = 0;
+        long[] diff = new long[2];
 
-        for (int i = 0; i < n; i++) {
+        for (int i = 0; i < s.length(); i++) {
             if (s.charAt(i) != t.charAt(i)) {
-                mismatch++;
+                diff[s.charAt(i) - '0']++;
             }
         }
 
-        if (mismatch == 0) {
-            return 0;
-        }
+        long mn = Math.min(diff[0], diff[1]);
+        long mx = Math.max(diff[0], diff[1]);
 
-        long flip = flipCost;
-        long swap = swapCost;
-        long cross = crossCost;
+        long f = flipCost;
+        long sw = swapCost;
+        long cr = crossCost;
 
-        long pairCost = Math.min(2 * flip, Math.min(2 * swap, 2 * cross));
-        long ans = (mismatch / 2) * pairCost;
+        long ans = mn * Math.min(sw, 2 * f);
 
-        if (mismatch % 2 == 1) {
-            ans += flip;
-        }
+        long remaining = mx - mn;
+
+        ans += (remaining / 2) * Math.min(cr + sw, 2 * f);
+
+        ans += (remaining % 2) * f;
 
         return ans;
     }
