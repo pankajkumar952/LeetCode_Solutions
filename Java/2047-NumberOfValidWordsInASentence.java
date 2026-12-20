@@ -1,4 +1,3 @@
-
 class Solution {
     public int countValidWords(String sentence) {
         String[] words = sentence.trim().split("\\s+");
