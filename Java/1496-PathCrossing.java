@@ -1,7 +1,4 @@
-
-
 import java.util.*;
-
 class Solution {
     public boolean isPathCrossing(String path) {
         Set<String> visited = new HashSet<>();
