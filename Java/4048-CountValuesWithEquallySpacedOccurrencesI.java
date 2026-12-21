@@ -1,7 +1,4 @@
-
-
 import java.util.*;
-
 class Solution {
     public int countSpecialIntegers(int[] nums) {
         Map<Integer, List<Integer>> map = new HashMap<>();
