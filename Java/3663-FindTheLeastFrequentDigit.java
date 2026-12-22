@@ -1,4 +1,3 @@
-
 class Solution {
     public int getLeastFrequentDigit(int n) {
         int[] freq = new int[10];
