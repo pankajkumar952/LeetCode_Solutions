@@ -1,19 +1,22 @@
 class Solution {
-    public List<Integer> findDisappearedNumbers(int[] nums) {
-        List<Integer> result = new ArrayList<>();
+    public int longestPalindrome(String s) {
+        int[] freq = new int[128];
 
-        boolean[] seen = new boolean[nums.length + 1];
-
-        for (int num : nums) {
-            seen[num] = true;
+        for (char c : s.toCharArray()) {
+            freq[c]++;
         }
 
-        for (int i = 1; i <= nums.length; i++) {
-            if (!seen[i]) {
-                result.add(i);
+        int length = 0;
+        boolean oddFound = false;
+
+        for (int count : freq) {
+            length += (count / 2) * 2;
+
+            if (count % 2 == 1) {
+                oddFound = true;
             }
         }
 
-        return result;
+        return oddFound ? length + 1 : length;
     }
 }
