@@ -12,11 +12,11 @@ class Solution {
                     perimeter += 4;
 
                     if (i > 0 && grid[i - 1][j] == 1) {
-                        perimeter--;
+                        perimeter -= 2;
                     }
 
                     if (j > 0 && grid[i][j - 1] == 1) {
-                        perimeter--;
+                        perimeter -= 2;
                     }
                 }
             }
