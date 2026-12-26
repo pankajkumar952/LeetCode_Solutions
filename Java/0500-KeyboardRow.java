@@ -1,80 +1,41 @@
-500. Keyboard Row
-Easy
-Topics
-premium lock icon
-Companies
-Given an array of strings words, return the words that can be typed using letters of the alphabet on only one row of American keyboard like the image below.
+import java.util.*;
+class Solution {
+    public String[] findWords(String[] words) {
+        String row1 = "qwertyuiop";
+        String row2 = "asdfghjkl";
+        String row3 = "zxcvbnm";
 
-Note that the strings are case-insensitive, both lowercased and uppercased of the same letter are treated as if they are at the same row.
+        List<String> result = new ArrayList<>();
 
-In the American keyboard:
+        for (String word : words) {
+            String w = word.toLowerCase();
 
-the first row consists of the characters "qwertyuiop",
-the second row consists of the characters "asdfghjkl", and
-the third row consists of the characters "zxcvbnm".
+            String row;
 
- 
+            char first = w.charAt(0);
 
-Example 1:
+            if (row1.indexOf(first) != -1) {
+                row = row1;
+            } else if (row2.indexOf(first) != -1) {
+                row = row2;
+            } else {
+                row = row3;
+            }
 
-Input: words = ["Hello","Alaska","Dad","Peace"]
+            boolean valid = true;
 
-Output: ["Alaska","Dad"]
+            for (int i = 0; i < w.length(); i++) {
+                if (row.indexOf(w.charAt(i)) == -1) {
+                    valid = false;
+                    break;
+                }
+            }
 
-Explanation:
+            if (valid) {
+                result.add(word);
+            }
+        }
 
-Both "a" and "A" are in the 2nd row of the American keyboard due to case insensitivity.
-
-Example 2:
-
-Input: words = ["omk"]
-
-Output: []
-
-Example 3:
-
-Input: words = ["adsdf","sfd"]
-
-Output: ["adsdf","sfd"]
-
- 
-
-Constraints:
-
-1 <= words.length <= 20
-1 <= words[i].length <= 100
-words[i] consists of English letters (both lowercase and uppercase). 
- 
-Seen this question in a real interview before?
-1/6
-Yes
-No
-Accepted
-364,404/487.6K
-Acceptance Rate
-74.7%
-Topics
-icon
-Companies
-Similar Questions
-Discussion (109)
-
-
-Choose a type
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Copyright © 2026 LeetCode. All rights reserved.
+        return result.toArray(new String[0]);
+    }
+}
