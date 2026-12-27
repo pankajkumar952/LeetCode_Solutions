@@ -1,5 +1,5 @@
 class Solution {
-    public String trafficLight(int timer) {
+    public String trafficSignal(int timer) {
         if (timer == 0) {
             return "Green";
         } else if (timer == 30) {
