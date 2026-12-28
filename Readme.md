@@ -1,23 +1,24 @@
 # LeetCode Solutions 🚀
 
-A collection of my **LeetCode solutions written exclusively in Java**, created to strengthen Data Structures and Algorithms (DSA), improve problem-solving skills, and prepare for technical coding interviews.
+A collection of my **LeetCode solutions written in Java, Python, and SQL**, created to strengthen Data Structures and Algorithms (DSA), improve problem-solving skills, master database concepts, and prepare for technical coding interviews.
 
-This repository represents my continuous learning journey through LeetCode. I focus on understanding problem-solving patterns, writing clean and efficient Java code, handling edge cases, and analyzing time and space complexity.
+This repository represents my continuous learning journey through LeetCode. I focus on understanding problem-solving patterns, writing clean and efficient code, handling edge cases, and analyzing time and space complexity.
 
-My goal is not just to solve problems but to understand the logic behind every solution and continuously improve my programming skills.
+My goal is not just to solve problems but to understand the logic behind every solution and continuously improve my programming and analytical skills.
 
 ## 🎯 Goals
 
 - Strengthen Data Structures and Algorithms fundamentals.
 - Improve logical thinking and problem-solving abilities.
 - Master common coding and algorithmic patterns.
-- Write clean, readable, and optimized Java solutions.
+- Practice programming using Java and Python.
+- Strengthen SQL and database query-writing skills.
+- Write clean, readable, and optimized solutions.
 - Understand brute-force and optimized approaches.
 - Improve time and space complexity analysis.
 - Prepare for technical coding interviews.
 - Maintain consistency in daily coding practice.
 - Track my LeetCode learning journey.
-
 
 ## 📂 Repository Structure
 
@@ -26,18 +27,39 @@ LeetCode_Solutions/
 │
 ├── README.md
 │
-└── Java/
-    ├── Two_Sum.java
-    ├── Valid_Parentheses.java
-    ├── Binary_Search.java
-    ├── Merge_Two_Sorted_Lists.java
-    ├── Best_Time_to_Buy_and_Sell_Stock.java
-    ├── Longest_Substring_Without_Repeating_Characters.java
-    ├── Contains_Duplicate.java
-    ├── Maximum_Subarray.java
-    ├── Valid_Anagram.java
+├── Java/
+│   ├── Two_Sum.java
+│   ├── Valid_Parentheses.java
+│   ├── Binary_Search.java
+│   ├── Merge_Two_Sorted_Lists.java
+│   └── ...
+│
+├── Python/
+│   ├── Two_Sum.py
+│   ├── Valid_Parentheses.py
+│   ├── Binary_Search.py
+│   └── ...
+│
+└── SQL/
+    ├── Combine_Two_Tables.sql
+    ├── Second_Highest_Salary.sql
+    ├── Duplicate_Emails.sql
     └── ...
 ```
+
+## 💻 Languages Used
+
+### ☕ Java
+
+Java is used to practice DSA, object-oriented programming, data structures, algorithms, and optimized problem-solving techniques.
+
+### 🐍 Python
+
+Python is used to strengthen programming fundamentals, implement algorithms, solve DSA problems, and develop efficient solutions using Python's built-in features.
+
+### 🗄️ SQL
+
+SQL is used to practice database-related problems, data retrieval, filtering, aggregation, joins, subqueries, and advanced query-writing techniques.
 
 ## 📚 Topics Covered
 
@@ -76,19 +98,39 @@ LeetCode_Solutions/
 - Memoization
 - Tabulation
 
+### SQL & Database Concepts
+
+- SELECT Statements
+- WHERE Conditions
+- ORDER BY
+- GROUP BY
+- HAVING
+- Aggregate Functions
+- DISTINCT
+- INNER JOIN
+- LEFT JOIN
+- RIGHT JOIN
+- Self Joins
+- Subqueries
+- Common Table Expressions (CTEs)
+- Window Functions
+- CASE Statements
+- UNION and UNION ALL
+- Database Filtering and Aggregation
+
 ## 💻 Problem Difficulty
 
 ### 🟢 Easy
 
-Problems focused on fundamental programming concepts, basic data structures, and common problem-solving techniques.
+Problems focused on fundamental programming concepts, basic data structures, SQL queries, and common problem-solving techniques.
 
 ### 🟡 Medium
 
-Problems focused on optimization, intermediate algorithms, and commonly used DSA patterns.
+Problems focused on optimization, intermediate algorithms, advanced SQL queries, and commonly used DSA patterns.
 
 ### 🔴 Hard
 
-Problems involving advanced algorithms, complex data structures, and challenging problem-solving techniques.
+Problems involving advanced algorithms, complex data structures, challenging SQL queries, and advanced problem-solving techniques.
 
 ## 🧠 Problem-Solving Approach
 
@@ -99,17 +141,15 @@ Understand the Problem
         ↓
 Identify the Pattern
         ↓
-Develop a Brute Force Approach
+Develop an Initial Approach
         ↓
 Optimize the Solution
         ↓
-Implement Using Java
+Implement Using Java / Python / SQL
         ↓
 Test Edge Cases
         ↓
-Analyze Time Complexity
-        ↓
-Analyze Space Complexity
+Analyze Time and Space Complexity
         ↓
 Review the Solution
         ↓
@@ -120,7 +160,7 @@ The objective is not only to get an Accepted submission but also to understand *
 
 ## ⏱️ Complexity Analysis
 
-Whenever applicable, each solution focuses on:
+For algorithmic problems, I focus on:
 
 - Time Complexity
 - Space Complexity
@@ -134,28 +174,48 @@ Time Complexity: O(n)
 Space Complexity: O(n)
 ```
 
-Understanding complexity is an important part of my DSA and technical interview preparation.
+For SQL problems, I focus on:
+
+- Query correctness
+- Efficient joins
+- Filtering and aggregation
+- Subquery optimization
+- Window function usage
+- Handling NULL values and duplicate records
+
+Understanding efficiency is an important part of my coding and technical interview preparation.
 
 ## 📌 Naming Convention
 
-All Java solutions follow a consistent naming convention:
+All solutions follow a consistent naming convention based on their respective programming languages.
 
+**Java**
 ```text
 Problem_Name.java
+```
+
+**Python**
+```text
+Problem_Name.py
+```
+
+**SQL**
+```text
+Problem_Name.sql
 ```
 
 Examples:
 
 ```text
 Two_Sum.java
+Two_Sum.py
+Second_Highest_Salary.sql
 Valid_Parentheses.java
-Binary_Search.java
-Merge_Two_Sorted_Lists.java
-Best_Time_to_Buy_and_Sell_Stock.java
-Longest_Substring_Without_Repeating_Characters.java
+Binary_Search.py
+Combine_Two_Tables.sql
 ```
 
-Every solution is stored directly inside the `Java` folder.
+Every solution is stored inside its respective language folder.
 
 ## 🔄 Daily Coding Workflow
 
@@ -170,11 +230,13 @@ Understand the Problem
    ↓
 Identify the Pattern
    ↓
-Solve Using Java
+Choose the Appropriate Language
+   ↓
+Solve the Problem
    ↓
 Test the Solution
    ↓
-Analyze Complexity
+Analyze Complexity / Query Efficiency
    ↓
 Review and Optimize
    ↓
@@ -187,18 +249,21 @@ Git Push
 GitHub
 ```
 
-This workflow helps me improve both DSA skills and Git/GitHub practices.
+This workflow helps me improve programming skills, database knowledge, DSA fundamentals, and Git/GitHub practices.
 
 ## 📈 Progress Tracking
 
 | Category | Status |
 |---|---|
+| ☕ Java Solutions | 🔄 In Progress |
+| 🐍 Python Solutions | 🔄 In Progress |
+| 🗄️ SQL Solutions | 🔄 In Progress |
 | 🟢 Easy Problems | 🔄 In Progress |
 | 🟡 Medium Problems | 🔄 In Progress |
 | 🔴 Hard Problems | 🔄 In Progress |
-| ☕ Java Programming | 🔄 In Progress |
 | 📚 DSA Fundamentals | 🔄 In Progress |
 | 🧠 DSA Patterns | 🔄 In Progress |
+| 🗃️ Database Concepts | 🔄 In Progress |
 | 💻 Interview Preparation | 🔄 In Progress |
 | 🔥 Daily Coding Practice | 🔄 In Progress |
 
@@ -206,26 +271,31 @@ This section will be updated as my LeetCode journey progresses.
 
 ## 🏆 Practice Principles
 
-- Solve every problem using Java.
+- Practice programming using Java and Python.
+- Solve database problems using SQL.
 - Understand the problem before coding.
 - Identify the underlying algorithmic pattern.
-- Start with brute force when useful.
-- Focus on optimizing the solution.
+- Start with an initial approach before optimization.
+- Focus on efficient and readable solutions.
 - Consider edge cases carefully.
-- Write clean and readable Java code.
 - Analyze time and space complexity.
+- Write optimized SQL queries.
 - Review incorrect submissions and understand mistakes.
 - Focus on understanding rather than memorization.
 - Practice consistently.
 
 ## 🚀 Long-Term Goal
 
-The long-term goal of this repository is to build strong DSA fundamentals, master Java problem-solving techniques, and become confident in technical coding interviews.
+The long-term goal of this repository is to build strong programming fundamentals, master DSA concepts, improve SQL skills, and become confident in technical coding interviews.
 
 My preparation focuses on:
 
 ```text
 Java Programming
+       +
+Python Programming
+       +
+SQL & Database Concepts
        +
 Data Structures
        +
@@ -242,11 +312,13 @@ Interview Preparation
 
 ## 📊 Learning Journey
 
-This repository represents my ongoing **Java-only LeetCode and DSA preparation journey**.
+This repository represents my ongoing **Java, Python, SQL, and DSA preparation journey**.
 
 I will continuously:
 
-- Add new LeetCode solutions using Java.
+- Add new LeetCode solutions in Java.
+- Add new LeetCode solutions in Python.
+- Practice SQL database problems.
 - Explore different algorithmic patterns.
 - Improve previously written solutions.
 - Revisit difficult problems.
@@ -256,7 +328,7 @@ I will continuously:
 
 The goal is not simply to solve hundreds of problems.
 
-The goal is to **understand patterns, strengthen Java programming skills, improve consistency, and become a better problem solver.**
+The goal is to **understand patterns, strengthen programming skills, improve database knowledge, build consistency, and become a better problem solver.**
 
 > Solve. Understand. Optimize. Repeat. 🚀
 
@@ -268,47 +340,16 @@ The goal is to **understand patterns, strengthen Java programming skills, improv
 
 ## 📌 Disclaimer
 
-This repository is maintained for educational purposes, DSA practice, technical interview preparation, and personal progress tracking.
+This repository is maintained for educational purposes, DSA practice, SQL learning, technical interview preparation, and personal progress tracking.
 
-All solutions are part of my personal coding practice and learning journey. Every solution is implemented exclusively in Java.
+All solutions are part of my personal coding practice and learning journey.
 
 ## ⭐ Final Note
 
 Thank you for visiting my **LeetCode Solutions** repository!
 
-I will continue solving problems exclusively in Java, strengthening my DSA fundamentals, and documenting my coding journey.
+I will continue solving problems using Java, Python, and SQL, improving my DSA fundamentals, strengthening database concepts, and documenting my coding journey.
 
-**One Language. One Repository. One Goal. Java All the Way! ☕🚀**
+**Three Technologies. One Repository. One Goal. Continuous Improvement! ☕🐍🗄️🚀**
 
 **Keep Learning. Keep Coding. Keep Improving.**
-## 📊 Learning Journey
-
-This repository represents my ongoing **Java DSA and coding interview preparation**.
-
-I will continuously add new LeetCode solutions, revisit previously solved problems, and improve my understanding of different algorithms and problem-solving patterns.
-
-The goal is not simply to solve hundreds of problems.
-
-The goal is to **understand patterns, improve consistency, and become a better problem solver.**
-
-> Solve. Understand. Optimize. Repeat. 🚀
-
-## 🔗 Profiles
-
-* **GitHub:** https://github.com/pankajkumar952
-* **LeetCode:** https://leetcode.com/u/pankjku/
-* **LinkedIn:** https://www.linkedin.com/in/pankaj-kumar-0b82a8238/
-
-## 📌 Disclaimer
-
-This repository is created for learning, DSA practice, technical interview preparation, and personal progress tracking.
-
-The solutions are maintained as part of my personal coding practice and learning journey.
-
-## ⭐ Final Note
-
-Thank you for visiting my **LeetCode Solutions** repository.
-
-I will continue solving problems in Java, improving my DSA fundamentals, and documenting my coding journey.
-
-**Keep Learning. Keep Coding. Keep Improving. 🚀**
