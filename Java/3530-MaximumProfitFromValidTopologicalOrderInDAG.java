@@ -1,5 +1,5 @@
 class Solution {
-    public long maxProfit(int n, int[][] edges, int[] score) {
+    public int maxProfit(int n, int[][] edges, int[] score) {
         int[] prerequisites = new int[n];
 
         for (int[] edge : edges) {
@@ -32,6 +32,6 @@ class Solution {
             }
         }
 
-        return dp[total - 1];
+        return (int) dp[total - 1];
     }
 }
