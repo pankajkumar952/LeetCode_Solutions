@@ -1,4 +1,3 @@
-
 class Solution {
     public boolean isNumber(String s) {
         boolean digit = false;
